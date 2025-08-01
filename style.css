@@ -1,0 +1,654 @@
+* {
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+
+}
+
+.navbar {
+    height: 60px;
+    background-color: #131921;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.nav-logo {
+    height: 50px;
+    width: 100px;
+}
+
+.logo {
+    background-image: url();
+    height: 50px;
+    width: 100%;
+    background-size: cover;
+    /* background-position: center;
+    background-repeat: no-repeat; */
+
+}
+
+.border {
+    border: 1px solid transparent;
+
+
+}
+
+.border:hover {
+    border: 1px solid white;
+    cursor: pointer;
+
+}
+
+/** box2 **/
+.address-first {
+    color: #cccccc;
+    font-size: 0.85rem;
+    margin-left: 21px;
+
+}
+
+.address-second {
+    font-size: 1rem;
+    margin-left: 1px;
+}
+
+.address-icon {
+    display: flex;
+    align-items: center;
+
+}
+
+/** box3 **/
+.nav-search {
+    display: flex;
+    /* background-color: antiquewhite; */
+    justify-content: space-evenly;
+    margin-left: 20px;
+    width: 620px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+
+}
+
+.nav-search:hover {
+    border: 2px solid yellowgreen;
+
+}
+
+.search-select {
+    background-color: #f3f3f3;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    width: 45px;
+    text-align: center;
+    border: none;
+}
+
+.search-input {
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+
+.search-icon {
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    background-color: rgb(205, 215, 22);
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    color: #131921;
+}
+
+.language-selector {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-weight: 600;
+}
+
+.nav-flag {
+    background-image: url(./assets/pk.webp);
+    height: 30px;
+    width: 20px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    align-items: center;
+    display: flex;
+    margin-right: 4px;
+    margin-top: 15px;
+    font-style: oblique;
+
+
+}
+
+.language-select {
+    background-color: transparent;
+    color: #cccccc;
+    border: none;
+}
+
+span {
+    font-size: 0.8rem;
+}
+
+.nav-secend {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/* .nav-signin {
+    display: flex;
+} */
+
+.nav-cart i {
+    font-size: 25px;
+}
+
+.nav-cart {
+    font-size: 14px;
+    font-weight: 700;
+
+}
+
+.panel {
+    height: 40px;
+    background-color: #232f3e;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.panel-ops p {
+    display: inline;
+    margin-left: 15px;
+}
+
+.panel-ops {
+    width: 70%;
+    font-size: 14px;
+}
+
+.hero-section {
+    background-image: url(./assets/71xHyqBwdcL._SX3000_.jpg);
+    background-size: cover;
+    height: 320px;
+
+}
+
+.hero-section:hover {
+    cursor: pointer;
+
+}
+
+.shope-section {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e4dfdc;
+    flex-wrap: wrap;
+
+}
+
+
+.box {
+    /* border: 2px solid black; */
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 10px;
+}
+
+/* .box:hover {
+    cursor: pointer;
+
+} */
+
+.box-img {
+    height: 303px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    /* display: flex; */
+    /* flex-wrap: wrap; */
+}
+.box-img:hover {
+    cursor: pointer;
+}
+.box-content {
+    margin-left: 10px;
+    margin-right: 10px;
+    /* display: flex ; */
+
+}
+
+.box4prod {
+    height: 435px;
+    width: 23%;
+    background-color: white;
+    margin-top: 10px;
+    /* justify-content: center; */
+    gap: 15px;
+    padding-left: 23px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.box-img1 {
+    background-image: url(./assets/dress_SPRING_DT_CAT_CARD_2_x1._SY116_CB595261253_.jpg);
+    width: 125px;
+    height: 115px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: -25px;
+    border-radius: 10px;
+}
+
+.box-img1:hover {
+    cursor: pointer;
+}
+.box-img2 {
+    background-image: url(./assets/knite_SPRING_DT_CAT_CARD_3_x1._SY116_CB595261253_.jpg);
+    width: 125px;
+    height: 115px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: -25px;
+    border-radius: 10px;
+}
+
+.box-img2:hover {
+    cursor: pointer;
+}
+
+.box-img3 {
+    background-image: url(./assets/jacketSPRING_DT_CAT_CARD_1_x1._SY116_CB595261253_.jpg);
+    width: 125px;
+    height: 115px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.box-img3:hover {
+    cursor: pointer;
+}
+
+.box-img4 {
+    background-image: url(./assets/braclet_SPRING_DT_CAT_CARD_4_x1._SY116_CB595261253_.jpg);
+    width: 125px;
+    height: 115px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-bottom: 3px;
+    border-radius: 10px;
+}
+
+.box-img4:hover {
+    cursor: pointer;
+}
+
+
+
+.box-img1>p {
+    padding-top: 120px;
+    font-size: 14px;
+    color: #37475a;
+    /* margin-top: 500px; */
+}
+.box-img2>p {
+    padding-top: 120px;
+    font-size: 14px;
+    color: #37475a;
+    /* margin-top: 500px; */
+}
+
+.box-img3>p {
+    padding-top: 120px;
+    font-size: 14px;
+    color: #37475a;
+    /* margin-top: 500px; */
+}
+.box-img4>p {
+    padding-top: 120px;
+    font-size: 14px;
+    color: #37475a;
+    /* margin-top: 500px; */
+}
+
+.box4prod>p {
+    color: #37475a;
+    /* margin-top: -1x; */
+}
+
+#deals-heading {
+    /* font-size: 22px; */
+    margin-top: 23px;
+}
+
+.box3-prod .box-img1 {
+    background-image: url(./assets/CleaningTool_2x._SY232_CB563137408_.jpg);
+}
+.box3-prod .box-img2 {
+    background-image: url(./assets/Bedding_2x._SY232_CB563137408_.jpg);
+}
+
+.box3-prod .box-img3 {
+    background-image: url(./assets/HomeDecor_2x._SY232_CB563137408_.jpg);
+}
+.box3-prod .box-img4 {
+    background-image: url(./assets/HomeStorage_2x._SY232_CB563137408_.jpg);
+}
+
+/* adding box4-product pictures*/
+.box4-prod .box-img1 {
+    background-image: url(./assets/Bag_BTS25_2x._SY232_CB789327598_.jpg);
+}
+.box4-prod .box-img2 {
+    background-image: url(./assets/Electronics_BTS25_2x._SY232_CB789327598_.jpg);
+}
+
+.box4-prod .box-img3 {
+    background-image: url(./assets/Stationery_BTS25_2x._SY232_CB789327598_.jpg);
+}
+.box4-prod .box-img4 {
+    background-image: url(./assets/Fashion_BTS25_2x._SY232_CB789327598_.jpg);
+}
+
+
+/* adding box6-product pictures*/
+.box6-prod .box-img1 {
+    background-image: url(./assets/jeans_2x._SY232_CB624172947_.jpg);
+}
+.box6-prod .box-img2 {
+    background-image: url(./assets/t-shirts_2x._SY232_CB623353881_.jpg);
+}
+
+.box6-prod .box-img3 {
+    background-image: url(./assets/W_DRESSES_2x._SY232_CB623353881_.jpg);
+}
+.box6-prod .box-img4 {
+    background-image: url(./assets/W_SHOES_2x._SY232_CB624172947_.jpg);
+}
+
+/* adding box7-product pictures*/
+.box7-prod .box-img1 {
+    background-image: url(./assets/WomenWatches_2x._SY232_CB564394432_.jpg);
+}
+.box7-prod .box-img2 {
+    background-image: url(./assets/MenWatches_2x._SY232_CB564394432_.jpg);
+}
+
+.box7-prod .box-img3 {
+    background-image: url(./assets/GirlWatches_2x._SY232_CB564394432_.jpg);
+}
+.box7-prod .box-img4 {
+    background-image: url(./assets/BoyWatches_2x._SY232_CB564394432_.jpg);
+}
+
+
+/* adding box8-product pictures*/
+.box8-prod .box-img1 {
+    background-image: url(./assets/Books._SY232_CB549022351_.jpg);
+}
+.box8-prod .box-img2 {
+    background-image: url(./assets/Fashion._SY232_CB549022351_.jpg);
+}
+
+.box8-prod .box-img3 {
+    background-image: url(./assets/Desktops._SY232_CB549022351_.jpg);
+}
+.box8-prod .box-img4 {
+    background-image: url(./assets/eauty._SY232_CB549022351_.jpg);
+}
+
+
+.books-section {
+    height: 281px;
+    width: 1250px;
+    background-color: #fff;
+    margin: 10px 5px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+/* #fff */
+.books-picture {
+    height: 132px;
+    width: 1250px;
+    margin: 10px 5px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+ .book {
+    width: 132.5px;
+    height: 200px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+ }
+
+ .books-picture .book7 {
+    width: 240.5px;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+ }
+
+ .books-picture .book5 {
+    width: 154.5px;
+    height: 200px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+ }
+
+ .books-section #books-heading {
+    margin-top: 20px;
+    margin-left: 25px;
+ } 
+
+ .book:hover {
+    cursor: pointer;
+ }
+
+ .book1{
+     background-image: url(./assets/book1.jpg);
+ }
+
+ .book2 {
+     background-image: url(./assets/book2.jpg);  
+ }
+
+ .book3 {
+     background-image: url(./assets/book3.jpg);  
+ }
+
+ .book4 {
+     background-image: url(./assets/book4.jpg);  
+ }
+
+ .book5 {
+     background-image: url(./assets/book5.jpg);  
+ }
+
+ .book6 {
+     background-image: url(./assets/book6.jpg);  
+ }
+
+ .book7 {
+     background-image: url(./assets/book-7.jpg);  
+ }
+
+
+ .top-picks-section {
+    height: 281px;
+    width: 1250px;
+    background-color: #fff;
+    margin: 10px 5px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.top-picks-picture {
+    height: 132px;
+    width: 1250px;
+    margin: 20px 5px;
+    /* background-color: #7d7e7e; */
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.top-pick {
+    width: 262.5px;
+    height: 200px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+ }
+
+ .top-picks-section #top-picks-heading {
+    margin-top: 20px;
+    margin-left: 25px;
+ } 
+
+ .top-pick:hover {
+    cursor: pointer;
+ }
+
+.pick1{
+     background-image: url(./assets/drill-machine.jpg);
+ }
+
+ .pick2 {
+     background-image: url(./assets/machine-2.jpg);  
+ }
+
+ .pick3 {
+     background-image: url(./assets/computer-20-2.jpg);  
+ }
+
+ .pick4 {
+     background-image: url(./assets/babby-chair.jpg);  
+ }
+
+ .pick5 {
+     background-image: url(./assets/petient-chair.jpg);  
+ }
+
+.footer-panel1 {
+    height: 50px;
+    font-size: 13px;
+    background-color: #37475a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3px;
+}
+
+.footer-panel2 {
+    background-color: #232f3e;
+    height: 400px;
+    color: white;
+    display: flex;
+    font-size: 14px;
+    justify-content: space-evenly;
+}
+
+ul {
+    margin-top: 30px;
+
+}
+
+ul a {
+    display: block;
+    margin-top: 13px;
+    color: #dddddd;
+
+}
+
+.fotter-panel3 {
+    background-color: #232f3e;
+    height: 80px;
+    border-top: 0.1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    background-image: url(./assets/amazon_logo.png);
+    height: 50px;
+    width: 100px;
+    background-size: cover;
+}
+
+.footer-panel4 {
+    height: 300px;
+    background-color: #252323;
+    font-size: 12px;
+    color: white;
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+}
+
+.panel4-list1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 50px;
+    margin-right: 50px;
+
+}
+
+.panel4-list2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.list1 a {
+    font-size: 12px;
+    margin-top: 1px;
+
+}
+
+.foot-panel5 {
+    background-color: #0f1111;
+    color: white;
+    height: 60px;
+    font-size: 14px;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.pages {
+    display: flex;
+    justify-content: center;
+    margin-right: 10px;
+}
+
+.copyright {
+    display: flex;
+    justify-content: center;
+}
